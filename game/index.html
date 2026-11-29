@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Duel of the Lantern Spirits</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #120a20; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: 'Trebuchet MS', Verdana, sans-serif; color: #fff6e6;
+    min-height: 100vh; padding: 12px;
+  }
+  #wrap { width: min(1280px, 100%); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #1b1440;
+    border: 3px solid #6b4a2f; border-radius: 8px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  }
+  #foot {
+    margin-top: 10px; font-size: 13px; color: #d8c8b8; text-align: center; line-height: 1.5;
+  }
+  #foot b { color: #ffd23d; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="foot">
+      <b>EMBER CLASH</b> — Pyra the Ember Fox vs Glacia the Frost Wolf &middot;
+      P1: A/D move, W jump, S block, F jab, G kick, H special &middot;
+      P2: arrows, , jab, . kick, / special &middot; M mutes sound
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
